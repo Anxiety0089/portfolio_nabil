@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: #0A0A0A;
+    color: #F5F5F3;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection { background: #4F7FFF33; color: #F5F5F3; }
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: #0A0A0A; }
+  ::-webkit-scrollbar-thumb { background: #2A2A2A; border-radius: 2px; }
+}
+
+@layer components {
+  .section-label {
+    @apply text-xs font-medium tracking-widest text-muted uppercase mb-8;
+  }
+  .tag {
+    @apply text-xs px-2.5 py-1 rounded-md border border-border text-secondary bg-card;
+  }
+  .tag-blue { @apply text-xs px-2.5 py-1 rounded-md bg-blue-950 border border-blue-800 text-blue-300; }
+  .tag-teal { @apply text-xs px-2.5 py-1 rounded-md bg-teal-950 border border-teal-800 text-teal-300; }
+  .tag-amber { @apply text-xs px-2.5 py-1 rounded-md bg-amber-950 border border-amber-800 text-amber-300; }
+  .tag-purple { @apply text-xs px-2.5 py-1 rounded-md bg-purple-950 border border-purple-800 text-purple-300; }
+  .tag-coral { @apply text-xs px-2.5 py-1 rounded-md bg-red-950 border border-red-800 text-red-300; }
+  .card-base {
+    @apply bg-card border border-border rounded-2xl p-6;
+  }
+}
